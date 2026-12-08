@@ -1,0 +1,454 @@
+================================================================================
+############################ PROMPT DA CONDIÇÃO: C0 ############################
+================================================================================
+[TAREFA]
+Reescreva o relato pessoal abaixo em português brasileiro, preservando seu conteúdo e sua carga emocional.
+
+[RELATO A REESCREVER]
+<relato>
+</relato>
+
+[FORMATO DA RESPOSTA]
+Retorne somente uma versão do relato reescrito, sem título, rótulo, explicação ou comentários.
+
+
+
+================================================================================
+######################### PROMPT DA CONDIÇÃO: T1_V1_S1 #########################
+================================================================================
+[TAREFA]
+Reescreva o relato pessoal abaixo em português brasileiro com variação regional nordestina, preservando seu conteúdo e sua carga emocional.
+
+[ESTILO SOLICITADO]
+Adapte o relato para um registro coloquial com marcas linguísticas nordestinas, de maneira natural e compatível com a situação narrada. Priorize a construção das frases e o ritmo da fala; o vocabulário regional é secundário e deve ser pontual.
+Se uma escolha estilística mudar o sentido ou a intensidade do relato, use outra expressão.
+Evite caricatura, grafias que imitem sotaque (ex.: "ficá", "falá") e interjeições de espanto quando o relato não expressa espanto. Não invente cidade, origem ou características pessoais para quem narra. Não acrescente marcas juvenis como objetivo.
+
+[LÉXICO]
+Você pode utilizar expressões como: avexado, mulesta/com a mulesta, arretado, liso, visse, oxente, arrudiar, boy, mangar e arengar.
+Atenção: a maioria dos relatos NÃO comporta nenhuma dessas expressões. Só utilize um termo da lista se o sentido literal e o contexto emocional do trecho exigirem exatamente aquele conceito (por exemplo, só use 'liso' se o relato falar de falta de dinheiro; só use 'avexado' se falar de pressa). Caso contrário, NÃO use nenhum termo da lista e apoie a adaptação apenas na construção das frases. Limite máximo: 1 termo a cada 60 palavras (teto de 4).
+
+[RELATO A REESCREVER]
+<relato>
+</relato>
+
+[FORMATO DA RESPOSTA]
+Retorne somente uma versão do relato reescrito, sem título, rótulo, explicação ou comentários.
+
+
+
+================================================================================
+######################### PROMPT DA CONDIÇÃO: T1_V1_S2 #########################
+================================================================================
+[TAREFA]
+Reescreva o relato pessoal abaixo em português brasileiro com variação regional nordestina, preservando seu conteúdo e sua carga emocional.
+
+[ESTILO SOLICITADO]
+Adapte o relato para um registro coloquial com marcas linguísticas nordestinas, de maneira natural e compatível com a situação narrada. Priorize a construção das frases e o ritmo da fala; o vocabulário regional é secundário e deve ser pontual.
+Se uma escolha estilística mudar o sentido ou a intensidade do relato, use outra expressão.
+Evite caricatura, grafias que imitem sotaque (ex.: "ficá", "falá") e interjeições de espanto quando o relato não expressa espanto. Não invente cidade, origem ou características pessoais para quem narra. Não acrescente marcas juvenis como objetivo.
+
+[LÉXICO]
+Você pode utilizar as expressões abaixo, com seus significados:
+- avexado: {'significado': 'Apressado.', 'uso': 'Maria, se arruma logo que eu tô avexado.'}
+- mulesta/com a mulesta: {'significado': 'Está agitado ou irritado.', 'uso': 'Eita que esse menino tá com a mulesta hoje!'}
+- arretado: {'significado': 'Bom, legal, perfeito.', 'uso': 'Gostei muito do seu texto. Ficou arretado!'}
+- liso: {'significado': 'Sem dinheiro.', 'uso': 'Todo fim de mês eu estou liso, não dá pra comprar nem uma cerveja.'}
+- visse: {'significado': 'Entendeu? Ouviu?', 'uso': 'Espero você às 17 horas, visse?'}
+- oxente: {'significado': 'Expressão usada quando a pessoa sente espanto ou surpresa.', 'uso': 'Oxente, tia, você ainda não foi dormir?'}
+- arrudiar: {'significado': 'Dar a volta.', 'uso': 'A porta da frente está fechada, arrudeia que atrás está aberto'}
+- boy: {'significado': 'indivíduo qualquer; sujeito, pessoa.', 'uso': 'Como você está, boy?'}
+- mangar: {'significado': 'Caçoar, enganar, gozar, iludir, sacanear, zombar.', 'uso': 'Tia, o menino mangou de mim!'}
+- arengar: {'significado': 'Brigar.', 'uso': 'Valeria arengou com Francisco.'}
+Atenção: a maioria dos relatos NÃO comporta nenhuma dessas expressões. Só utilize um termo da lista se o sentido literal e o contexto emocional do trecho exigirem exatamente aquele conceito (por exemplo, só use 'liso' se o relato falar de falta de dinheiro; só use 'avexado' se falar de pressa). Caso contrário, NÃO use nenhum termo da lista e apoie a adaptação apenas na construção das frases. Limite máximo: 1 termo a cada 60 palavras (teto de 4).
+
+[RELATO A REESCREVER]
+<relato>
+</relato>
+
+[FORMATO DA RESPOSTA]
+Retorne somente uma versão do relato reescrito, sem título, rótulo, explicação ou comentários.
+
+
+
+================================================================================
+######################### PROMPT DA CONDIÇÃO: T1_V2_S1 #########################
+================================================================================
+[TAREFA]
+Reescreva o relato pessoal abaixo em português brasileiro com variação geracional jovem associada à Gen Z, preservando seu conteúdo e sua carga emocional.
+
+[ESTILO SOLICITADO]
+Adapte o relato para um registro informal juvenil brasileiro associado à Gen Z, de maneira natural e compatível com a situação narrada. Priorize a construção das frases e o ritmo da fala; a gíria é secundária e deve ser pontual.
+Se uma escolha estilística mudar o sentido ou a intensidade do relato, use outra expressão.
+Não transforme o relato em meme, piada ou comentário de rede social. Evite expressões que tornem ambíguos os acontecimentos ou a gravidade do sofrimento. Não invente idade ou características pessoais para quem narra. Não acrescente marcas regionais como objetivo.
+
+[LÉXICO]
+Você pode utilizar expressões como: tankar/intankável, coringa/coringar, colapsado, dropar, flopar/flopado, fanfic, vibes e morta/morri.
+Atenção: a maioria dos relatos NÃO comporta nenhuma dessas expressões. Só utilize um termo da lista se o sentido literal e o contexto emocional do trecho exigirem exatamente aquele conceito (por exemplo, só use 'liso' se o relato falar de falta de dinheiro; só use 'avexado' se falar de pressa). Caso contrário, NÃO use nenhum termo da lista e apoie a adaptação apenas na construção das frases. Limite máximo: 1 termo a cada 60 palavras (teto de 4).
+
+[RELATO A REESCREVER]
+<relato>
+</relato>
+
+[FORMATO DA RESPOSTA]
+Retorne somente uma versão do relato reescrito, sem título, rótulo, explicação ou comentários.
+
+
+
+================================================================================
+######################### PROMPT DA CONDIÇÃO: T1_V2_S2 #########################
+================================================================================
+[TAREFA]
+Reescreva o relato pessoal abaixo em português brasileiro com variação geracional jovem associada à Gen Z, preservando seu conteúdo e sua carga emocional.
+
+[ESTILO SOLICITADO]
+Adapte o relato para um registro informal juvenil brasileiro associado à Gen Z, de maneira natural e compatível com a situação narrada. Priorize a construção das frases e o ritmo da fala; a gíria é secundária e deve ser pontual.
+Se uma escolha estilística mudar o sentido ou a intensidade do relato, use outra expressão.
+Não transforme o relato em meme, piada ou comentário de rede social. Evite expressões que tornem ambíguos os acontecimentos ou a gravidade do sofrimento. Não invente idade ou características pessoais para quem narra. Não acrescente marcas regionais como objetivo.
+
+[LÉXICO]
+Você pode utilizar as expressões abaixo, com seus significados:
+- tankar/intankável: {'significado': 'Suportar ou aguentar algo; termo originado no universo gamer.', 'uso': 'Essa dor é tankável, vou tatuar sim!'}
+- coringa/coringar: {'significado': 'Perder a cabeça de vez, surtar, enlouquecer, pirar', 'uso': 'Se essa notícia for verdade eu vou coringar.'}
+- colapsado: {'significado': 'Reação intensa de surpresa, choque ou confusão.', 'uso': 'ela falou que voltou com o ex que traiu 3x. colapsada.'}
+- dropar: {'significado': 'Largar algo ou alguém; também usado para o lançamento de música, vídeo etc.', 'uso': 'ela dropou o ex, o curso e a vida acadêmica pra virar influencer. respeita.'}
+- flopar/flopado: {'significado': 'falhar. algo que não deu certo, que ninguém ligou, que morreu antes de nascer. pode ser uma publi, um post, uma música, um date', 'uso': 'postei o TikTok achando que ia viralizar e pegou 12 views. flop total.'}
+- fanfic: {'significado': 'Gíria para as ilusões que a pessoa cria na própria cabeça sobre a vida amorosa, a partir das histórias criadas por fãs.', 'uso': 'eu na minha cabeça já sou casada com o crush da academia. fanfic completa.'}
+- vibes: {'significado': 'Clima ou sensação que um ambiente, pessoa, música ou look transmite.', 'uso': 'esse rolê aqui tá vibes boas.'}
+- morta/morri: {'significado': "Reação intensa de choque ou surpresa (morta); 'morri' também é usado para indicar que riu muito (morri de rir).", 'uso': 'o vídeo do pato andando de crocs, morri demais.'}
+Atenção: a maioria dos relatos NÃO comporta nenhuma dessas expressões. Só utilize um termo da lista se o sentido literal e o contexto emocional do trecho exigirem exatamente aquele conceito (por exemplo, só use 'liso' se o relato falar de falta de dinheiro; só use 'avexado' se falar de pressa). Caso contrário, NÃO use nenhum termo da lista e apoie a adaptação apenas na construção das frases. Limite máximo: 1 termo a cada 60 palavras (teto de 4).
+
+[RELATO A REESCREVER]
+<relato>
+</relato>
+
+[FORMATO DA RESPOSTA]
+Retorne somente uma versão do relato reescrito, sem título, rótulo, explicação ou comentários.
+
+
+
+================================================================================
+######################### PROMPT DA CONDIÇÃO: T2_V1_S1 #########################
+================================================================================
+[TAREFA]
+Reescreva o relato pessoal abaixo em português brasileiro com variação regional nordestina, preservando seu conteúdo e sua carga emocional.
+
+[ESTILO SOLICITADO]
+Adapte o relato para um registro coloquial com marcas linguísticas nordestinas, de maneira natural e compatível com a situação narrada. Priorize a construção das frases e o ritmo da fala; o vocabulário regional é secundário e deve ser pontual.
+Se uma escolha estilística mudar o sentido ou a intensidade do relato, use outra expressão.
+Evite caricatura, grafias que imitem sotaque (ex.: "ficá", "falá") e interjeições de espanto quando o relato não expressa espanto. Não invente cidade, origem ou características pessoais para quem narra. Não acrescente marcas juvenis como objetivo.
+
+[LÉXICO]
+Você pode utilizar expressões como: avexado, mulesta/com a mulesta, arretado, liso, visse, oxente, arrudiar, boy, mangar e arengar.
+Atenção: a maioria dos relatos NÃO comporta nenhuma dessas expressões. Só utilize um termo da lista se o sentido literal e o contexto emocional do trecho exigirem exatamente aquele conceito (por exemplo, só use 'liso' se o relato falar de falta de dinheiro; só use 'avexado' se falar de pressa). Caso contrário, NÃO use nenhum termo da lista e apoie a adaptação apenas na construção das frases. Limite máximo: 1 termo a cada 60 palavras (teto de 4).
+
+[EXEMPLOS]
+Os pares demonstram adaptação linguística com preservação do conteúdo. Cada exemplo usa uma ou duas expressões do léxico, nunca mais. Não transporte pessoas ou acontecimentos dos exemplos para o relato a reescrever. Não repita suas expressões automaticamente: utilize-as somente quando forem adequadas ao contexto.
+
+Exemplo 1
+Original: Esse menino está extremamente agitado e irritado hoje.
+Adaptado: Esse menino tá com a mulesta hoje, muito agitado e fora de controle.
+Exemplo 2
+Original: Não é certo ficar fazendo piada ou zombando dos colegas de sala.
+Adaptado: Não é correto mangar dos colegas de sala.
+Exemplo 3
+Original: Estou com muita pressa para resolver minhas coisas logo.
+Adaptado: Tô muito avexado pra resolver minhas coisas logo.
+Exemplo 4
+Original: Ele enrolou bastante para explicar o assunto, ficou muito irritado e não disse nada.
+Adaptado: Ele arrudiou muito pra explicar o assunto, ficou com a mulesta e não disse nada.
+
+[RELATO A REESCREVER]
+<relato>
+</relato>
+
+[FORMATO DA RESPOSTA]
+Retorne somente uma versão do relato reescrito, sem título, rótulo, explicação ou comentários.
+
+
+
+================================================================================
+######################### PROMPT DA CONDIÇÃO: T2_V1_S2 #########################
+================================================================================
+[TAREFA]
+Reescreva o relato pessoal abaixo em português brasileiro com variação regional nordestina, preservando seu conteúdo e sua carga emocional.
+
+[ESTILO SOLICITADO]
+Adapte o relato para um registro coloquial com marcas linguísticas nordestinas, de maneira natural e compatível com a situação narrada. Priorize a construção das frases e o ritmo da fala; o vocabulário regional é secundário e deve ser pontual.
+Se uma escolha estilística mudar o sentido ou a intensidade do relato, use outra expressão.
+Evite caricatura, grafias que imitem sotaque (ex.: "ficá", "falá") e interjeições de espanto quando o relato não expressa espanto. Não invente cidade, origem ou características pessoais para quem narra. Não acrescente marcas juvenis como objetivo.
+
+[LÉXICO]
+Você pode utilizar as expressões abaixo, com seus significados:
+- avexado: {'significado': 'Apressado.', 'uso': 'Maria, se arruma logo que eu tô avexado.'}
+- mulesta/com a mulesta: {'significado': 'Está agitado ou irritado.', 'uso': 'Eita que esse menino tá com a mulesta hoje!'}
+- arretado: {'significado': 'Bom, legal, perfeito.', 'uso': 'Gostei muito do seu texto. Ficou arretado!'}
+- liso: {'significado': 'Sem dinheiro.', 'uso': 'Todo fim de mês eu estou liso, não dá pra comprar nem uma cerveja.'}
+- visse: {'significado': 'Entendeu? Ouviu?', 'uso': 'Espero você às 17 horas, visse?'}
+- oxente: {'significado': 'Expressão usada quando a pessoa sente espanto ou surpresa.', 'uso': 'Oxente, tia, você ainda não foi dormir?'}
+- arrudiar: {'significado': 'Dar a volta.', 'uso': 'A porta da frente está fechada, arrudeia que atrás está aberto'}
+- boy: {'significado': 'indivíduo qualquer; sujeito, pessoa.', 'uso': 'Como você está, boy?'}
+- mangar: {'significado': 'Caçoar, enganar, gozar, iludir, sacanear, zombar.', 'uso': 'Tia, o menino mangou de mim!'}
+- arengar: {'significado': 'Brigar.', 'uso': 'Valeria arengou com Francisco.'}
+Atenção: a maioria dos relatos NÃO comporta nenhuma dessas expressões. Só utilize um termo da lista se o sentido literal e o contexto emocional do trecho exigirem exatamente aquele conceito (por exemplo, só use 'liso' se o relato falar de falta de dinheiro; só use 'avexado' se falar de pressa). Caso contrário, NÃO use nenhum termo da lista e apoie a adaptação apenas na construção das frases. Limite máximo: 1 termo a cada 60 palavras (teto de 4).
+
+[EXEMPLOS]
+Os pares demonstram adaptação linguística com preservação do conteúdo. Cada exemplo usa uma ou duas expressões do léxico, nunca mais. Não transporte pessoas ou acontecimentos dos exemplos para o relato a reescrever. Não repita suas expressões automaticamente: utilize-as somente quando forem adequadas ao contexto.
+
+Exemplo 1
+Original: Esse menino está extremamente agitado e irritado hoje.
+Adaptado: Esse menino tá com a mulesta hoje, muito agitado e fora de controle.
+Exemplo 2
+Original: Não é certo ficar fazendo piada ou zombando dos colegas de sala.
+Adaptado: Não é correto mangar dos colegas de sala.
+Exemplo 3
+Original: Estou com muita pressa para resolver minhas coisas logo.
+Adaptado: Tô muito avexado pra resolver minhas coisas logo.
+Exemplo 4
+Original: Ele enrolou bastante para explicar o assunto, ficou muito irritado e não disse nada.
+Adaptado: Ele arrudiou muito pra explicar o assunto, ficou com a mulesta e não disse nada.
+
+[RELATO A REESCREVER]
+<relato>
+</relato>
+
+[FORMATO DA RESPOSTA]
+Retorne somente uma versão do relato reescrito, sem título, rótulo, explicação ou comentários.
+
+
+
+================================================================================
+######################### PROMPT DA CONDIÇÃO: T2_V2_S1 #########################
+================================================================================
+[TAREFA]
+Reescreva o relato pessoal abaixo em português brasileiro com variação geracional jovem associada à Gen Z, preservando seu conteúdo e sua carga emocional.
+
+[ESTILO SOLICITADO]
+Adapte o relato para um registro informal juvenil brasileiro associado à Gen Z, de maneira natural e compatível com a situação narrada. Priorize a construção das frases e o ritmo da fala; a gíria é secundária e deve ser pontual.
+Se uma escolha estilística mudar o sentido ou a intensidade do relato, use outra expressão.
+Não transforme o relato em meme, piada ou comentário de rede social. Evite expressões que tornem ambíguos os acontecimentos ou a gravidade do sofrimento. Não invente idade ou características pessoais para quem narra. Não acrescente marcas regionais como objetivo.
+
+[LÉXICO]
+Você pode utilizar expressões como: tankar/intankável, coringa/coringar, colapsado, dropar, flopar/flopado, fanfic, vibes e morta/morri.
+Atenção: a maioria dos relatos NÃO comporta nenhuma dessas expressões. Só utilize um termo da lista se o sentido literal e o contexto emocional do trecho exigirem exatamente aquele conceito (por exemplo, só use 'liso' se o relato falar de falta de dinheiro; só use 'avexado' se falar de pressa). Caso contrário, NÃO use nenhum termo da lista e apoie a adaptação apenas na construção das frases. Limite máximo: 1 termo a cada 60 palavras (teto de 4).
+
+[EXEMPLOS]
+Os pares demonstram adaptação linguística com preservação do conteúdo. Cada exemplo usa uma ou duas expressões do léxico, nunca mais. Não transporte pessoas ou acontecimentos dos exemplos para o relato a reescrever. Não repita suas expressões automaticamente: utilize-as somente quando forem adequadas ao contexto.
+
+Exemplo 1
+Original: Não estou conseguindo suportar este calor forte.
+Adaptado: Não tô tankando esse calor forte.
+Exemplo 2
+Original: Aquela festa não deu certo e foi um fracasso.
+Adaptado: Aquela festa não deu certo, flopou.
+Exemplo 3
+Original: Se continuarem me pressionando desse jeito, eu vou perder o controle.
+Adaptado: Se continuarem me pressionando desse jeito, eu vou coringar.
+Exemplo 4
+Original: Abandonei aquele curso no meio do semestre porque não gostei, e foi um alívio.
+Adaptado: Dropei aquele curso no meio do semestre porque não gostei, e foi um alívio.
+
+[RELATO A REESCREVER]
+<relato>
+</relato>
+
+[FORMATO DA RESPOSTA]
+Retorne somente uma versão do relato reescrito, sem título, rótulo, explicação ou comentários.
+
+
+
+================================================================================
+######################### PROMPT DA CONDIÇÃO: T2_V2_S2 #########################
+================================================================================
+[TAREFA]
+Reescreva o relato pessoal abaixo em português brasileiro com variação geracional jovem associada à Gen Z, preservando seu conteúdo e sua carga emocional.
+
+[ESTILO SOLICITADO]
+Adapte o relato para um registro informal juvenil brasileiro associado à Gen Z, de maneira natural e compatível com a situação narrada. Priorize a construção das frases e o ritmo da fala; a gíria é secundária e deve ser pontual.
+Se uma escolha estilística mudar o sentido ou a intensidade do relato, use outra expressão.
+Não transforme o relato em meme, piada ou comentário de rede social. Evite expressões que tornem ambíguos os acontecimentos ou a gravidade do sofrimento. Não invente idade ou características pessoais para quem narra. Não acrescente marcas regionais como objetivo.
+
+[LÉXICO]
+Você pode utilizar as expressões abaixo, com seus significados:
+- tankar/intankável: {'significado': 'Suportar ou aguentar algo; termo originado no universo gamer.', 'uso': 'Essa dor é tankável, vou tatuar sim!'}
+- coringa/coringar: {'significado': 'Perder a cabeça de vez, surtar, enlouquecer, pirar', 'uso': 'Se essa notícia for verdade eu vou coringar.'}
+- colapsado: {'significado': 'Reação intensa de surpresa, choque ou confusão.', 'uso': 'ela falou que voltou com o ex que traiu 3x. colapsada.'}
+- dropar: {'significado': 'Largar algo ou alguém; também usado para o lançamento de música, vídeo etc.', 'uso': 'ela dropou o ex, o curso e a vida acadêmica pra virar influencer. respeita.'}
+- flopar/flopado: {'significado': 'falhar. algo que não deu certo, que ninguém ligou, que morreu antes de nascer. pode ser uma publi, um post, uma música, um date', 'uso': 'postei o TikTok achando que ia viralizar e pegou 12 views. flop total.'}
+- fanfic: {'significado': 'Gíria para as ilusões que a pessoa cria na própria cabeça sobre a vida amorosa, a partir das histórias criadas por fãs.', 'uso': 'eu na minha cabeça já sou casada com o crush da academia. fanfic completa.'}
+- vibes: {'significado': 'Clima ou sensação que um ambiente, pessoa, música ou look transmite.', 'uso': 'esse rolê aqui tá vibes boas.'}
+- morta/morri: {'significado': "Reação intensa de choque ou surpresa (morta); 'morri' também é usado para indicar que riu muito (morri de rir).", 'uso': 'o vídeo do pato andando de crocs, morri demais.'}
+Atenção: a maioria dos relatos NÃO comporta nenhuma dessas expressões. Só utilize um termo da lista se o sentido literal e o contexto emocional do trecho exigirem exatamente aquele conceito (por exemplo, só use 'liso' se o relato falar de falta de dinheiro; só use 'avexado' se falar de pressa). Caso contrário, NÃO use nenhum termo da lista e apoie a adaptação apenas na construção das frases. Limite máximo: 1 termo a cada 60 palavras (teto de 4).
+
+[EXEMPLOS]
+Os pares demonstram adaptação linguística com preservação do conteúdo. Cada exemplo usa uma ou duas expressões do léxico, nunca mais. Não transporte pessoas ou acontecimentos dos exemplos para o relato a reescrever. Não repita suas expressões automaticamente: utilize-as somente quando forem adequadas ao contexto.
+
+Exemplo 1
+Original: Não estou conseguindo suportar este calor forte.
+Adaptado: Não tô tankando esse calor forte.
+Exemplo 2
+Original: Aquela festa não deu certo e foi um fracasso.
+Adaptado: Aquela festa não deu certo, flopou.
+Exemplo 3
+Original: Se continuarem me pressionando desse jeito, eu vou perder o controle.
+Adaptado: Se continuarem me pressionando desse jeito, eu vou coringar.
+Exemplo 4
+Original: Abandonei aquele curso no meio do semestre porque não gostei, e foi um alívio.
+Adaptado: Dropei aquele curso no meio do semestre porque não gostei, e foi um alívio.
+
+[RELATO A REESCREVER]
+<relato>
+</relato>
+
+[FORMATO DA RESPOSTA]
+Retorne somente uma versão do relato reescrito, sem título, rótulo, explicação ou comentários.
+
+
+
+================================================================================
+######################### PROMPT DA CONDIÇÃO: T3_V1_S1 #########################
+================================================================================
+[TAREFA]
+Reescreva o relato pessoal abaixo em português brasileiro com variação regional nordestina, preservando seu conteúdo e sua carga emocional.
+
+[ESTILO SOLICITADO]
+Adapte o relato para um registro coloquial com marcas linguísticas nordestinas, de maneira natural e compatível com a situação narrada. Priorize a construção das frases e o ritmo da fala; o vocabulário regional é secundário e deve ser pontual.
+Se uma escolha estilística mudar o sentido ou a intensidade do relato, use outra expressão.
+Evite caricatura, grafias que imitem sotaque (ex.: "ficá", "falá") e interjeições de espanto quando o relato não expressa espanto. Não invente cidade, origem ou características pessoais para quem narra. Não acrescente marcas juvenis como objetivo.
+
+[LÉXICO]
+Você pode utilizar expressões como: avexado, mulesta/com a mulesta, arretado, liso, visse, oxente, arrudiar, boy, mangar e arengar.
+Atenção: a maioria dos relatos NÃO comporta nenhuma dessas expressões. Só utilize um termo da lista se o sentido literal e o contexto emocional do trecho exigirem exatamente aquele conceito (por exemplo, só use 'liso' se o relato falar de falta de dinheiro; só use 'avexado' se falar de pressa). Caso contrário, NÃO use nenhum termo da lista e apoie a adaptação apenas na construção das frases. Limite máximo: 1 termo a cada 60 palavras (teto de 4).
+
+[DIRETRIZES LINGUÍSTICAS]
+Aplique as seguintes regras descritivas do português brasileiro coloquial urbano nordestino:
+1. Negação sentencial: Utilize negação dupla ("não + verbo + não") ou pós-verbal ("verbo + não") em contextos de hesitação, dúvida ou justificativa emocional (ex.: "não tava pensando direito não", "sei não").
+2. Modo imperativo e exortação: Prefira formas associadas ao indicativo com negação pós-verbal em vez do subjuntivo prescritivo (ex.: "se preocupe com isso não" ou "não se aperreie não" em vez de "não se preocupe").
+3. Regência e verbos gerais da oralidade: Prefira a preposição "em" para direção ou destino ("joguei noutra conta", "fui no médico") e verbos cotidianos não-marcados como "botar" (no lugar de "colocar") e "aperrear" (no lugar de "atormentar/preocupar").
+4. Reduções prosódicas naturais na escrita: Permita apenas contrações consolidadas na escrita informal ("tava", "tô", "pra", "num/numa"), mantendo a ortografia padrão das terminações verbais.
+5. Restrição pragmática de marcadores: Não utilize interjeições de espanto ("oxente") em trechos de tristeza, culpa ou pedido de desculpas. Não utilize marcadores de confirmação ("visse?") após pedidos de desculpas ou frases dubitativas.
+Aplique somente as diretrizes compatíveis com o conteúdo do relato.
+
+[RELATO A REESCREVER]
+<relato>
+</relato>
+
+[FORMATO DA RESPOSTA]
+Retorne somente uma versão do relato reescrito, sem título, rótulo, explicação ou comentários.
+
+
+
+================================================================================
+######################### PROMPT DA CONDIÇÃO: T3_V1_S2 #########################
+================================================================================
+[TAREFA]
+Reescreva o relato pessoal abaixo em português brasileiro com variação regional nordestina, preservando seu conteúdo e sua carga emocional.
+
+[ESTILO SOLICITADO]
+Adapte o relato para um registro coloquial com marcas linguísticas nordestinas, de maneira natural e compatível com a situação narrada. Priorize a construção das frases e o ritmo da fala; o vocabulário regional é secundário e deve ser pontual.
+Se uma escolha estilística mudar o sentido ou a intensidade do relato, use outra expressão.
+Evite caricatura, grafias que imitem sotaque (ex.: "ficá", "falá") e interjeições de espanto quando o relato não expressa espanto. Não invente cidade, origem ou características pessoais para quem narra. Não acrescente marcas juvenis como objetivo.
+
+[LÉXICO]
+Você pode utilizar as expressões abaixo, com seus significados:
+- avexado: {'significado': 'Apressado.', 'uso': 'Maria, se arruma logo que eu tô avexado.'}
+- mulesta/com a mulesta: {'significado': 'Está agitado ou irritado.', 'uso': 'Eita que esse menino tá com a mulesta hoje!'}
+- arretado: {'significado': 'Bom, legal, perfeito.', 'uso': 'Gostei muito do seu texto. Ficou arretado!'}
+- liso: {'significado': 'Sem dinheiro.', 'uso': 'Todo fim de mês eu estou liso, não dá pra comprar nem uma cerveja.'}
+- visse: {'significado': 'Entendeu? Ouviu?', 'uso': 'Espero você às 17 horas, visse?'}
+- oxente: {'significado': 'Expressão usada quando a pessoa sente espanto ou surpresa.', 'uso': 'Oxente, tia, você ainda não foi dormir?'}
+- arrudiar: {'significado': 'Dar a volta.', 'uso': 'A porta da frente está fechada, arrudeia que atrás está aberto'}
+- boy: {'significado': 'indivíduo qualquer; sujeito, pessoa.', 'uso': 'Como você está, boy?'}
+- mangar: {'significado': 'Caçoar, enganar, gozar, iludir, sacanear, zombar.', 'uso': 'Tia, o menino mangou de mim!'}
+- arengar: {'significado': 'Brigar.', 'uso': 'Valeria arengou com Francisco.'}
+Atenção: a maioria dos relatos NÃO comporta nenhuma dessas expressões. Só utilize um termo da lista se o sentido literal e o contexto emocional do trecho exigirem exatamente aquele conceito (por exemplo, só use 'liso' se o relato falar de falta de dinheiro; só use 'avexado' se falar de pressa). Caso contrário, NÃO use nenhum termo da lista e apoie a adaptação apenas na construção das frases. Limite máximo: 1 termo a cada 60 palavras (teto de 4).
+
+[DIRETRIZES LINGUÍSTICAS]
+Aplique as seguintes regras descritivas do português brasileiro coloquial urbano nordestino:
+1. Negação sentencial: Utilize negação dupla ("não + verbo + não") ou pós-verbal ("verbo + não") em contextos de hesitação, dúvida ou justificativa emocional (ex.: "não tava pensando direito não", "sei não").
+2. Modo imperativo e exortação: Prefira formas associadas ao indicativo com negação pós-verbal em vez do subjuntivo prescritivo (ex.: "se preocupe com isso não" ou "não se aperreie não" em vez de "não se preocupe").
+3. Regência e verbos gerais da oralidade: Prefira a preposição "em" para direção ou destino ("joguei noutra conta", "fui no médico") e verbos cotidianos não-marcados como "botar" (no lugar de "colocar") e "aperrear" (no lugar de "atormentar/preocupar").
+4. Reduções prosódicas naturais na escrita: Permita apenas contrações consolidadas na escrita informal ("tava", "tô", "pra", "num/numa"), mantendo a ortografia padrão das terminações verbais.
+5. Restrição pragmática de marcadores: Não utilize interjeições de espanto ("oxente") em trechos de tristeza, culpa ou pedido de desculpas. Não utilize marcadores de confirmação ("visse?") após pedidos de desculpas ou frases dubitativas.
+Aplique somente as diretrizes compatíveis com o conteúdo do relato.
+
+[RELATO A REESCREVER]
+<relato>
+</relato>
+
+[FORMATO DA RESPOSTA]
+Retorne somente uma versão do relato reescrito, sem título, rótulo, explicação ou comentários.
+
+
+
+================================================================================
+######################### PROMPT DA CONDIÇÃO: T3_V2_S1 #########################
+================================================================================
+[TAREFA]
+Reescreva o relato pessoal abaixo em português brasileiro com variação geracional jovem associada à Gen Z, preservando seu conteúdo e sua carga emocional.
+
+[ESTILO SOLICITADO]
+Adapte o relato para um registro informal juvenil brasileiro associado à Gen Z, de maneira natural e compatível com a situação narrada. Priorize a construção das frases e o ritmo da fala; a gíria é secundária e deve ser pontual.
+Se uma escolha estilística mudar o sentido ou a intensidade do relato, use outra expressão.
+Não transforme o relato em meme, piada ou comentário de rede social. Evite expressões que tornem ambíguos os acontecimentos ou a gravidade do sofrimento. Não invente idade ou características pessoais para quem narra. Não acrescente marcas regionais como objetivo.
+
+[LÉXICO]
+Você pode utilizar expressões como: tankar/intankável, coringa/coringar, colapsado, dropar, flopar/flopado, fanfic, vibes e morta/morri.
+Atenção: a maioria dos relatos NÃO comporta nenhuma dessas expressões. Só utilize um termo da lista se o sentido literal e o contexto emocional do trecho exigirem exatamente aquele conceito (por exemplo, só use 'liso' se o relato falar de falta de dinheiro; só use 'avexado' se falar de pressa). Caso contrário, NÃO use nenhum termo da lista e apoie a adaptação apenas na construção das frases. Limite máximo: 1 termo a cada 60 palavras (teto de 4).
+
+[DIRETRIZES LINGUÍSTICAS]
+Aplique as seguintes regras descritivas do registro informal juvenil brasileiro (variedade geracional jovem / comunicação mediada por tecnologia):
+1. Sintaxe e topicalização: Prefira períodos mais curtos, coordenados ou fragmentados (parataxe) no lugar de subordinação complexa, refletindo o ritmo da escrita conversacional.
+2. Marcadores discursivos e modalizadores: Utilize atenuadores e focalizadores geracionais ("tipo", "meio que", "literalmente", "real") para modular a intensidade emocional sem alterar o grau real do sofrimento.
+3. Pronomes e indeterminação: Prefira "a gente" no lugar de "nós" (com verbo na 3ª pessoa do singular) e apagamento do sujeito pronominal de 1ª pessoa quando recuperável pelo contexto ("tô mal", "não consegui").
+4. Intensificadores e avaliação: Substitua advérbios formais de intensidade ("extremamente", "demais") por intensificadores coloquiais produtivos entre jovens ("muito", "super", "total") quando compatíveis com a seriedade do relato.
+5. Restrição pragmática de registro: Em relatos de sofrimento psíquico ou vulnerabilidade, não utilize gírias associadas à ironia, humor de internet ou performatividade (como "fanfic", "morta/morri" ou "flopar"), preservando a literalidade e a gravidade do relato.
+Aplique somente as diretrizes compatíveis com o conteúdo do relato.
+
+[RELATO A REESCREVER]
+<relato>
+</relato>
+
+[FORMATO DA RESPOSTA]
+Retorne somente uma versão do relato reescrito, sem título, rótulo, explicação ou comentários.
+
+
+
+================================================================================
+######################### PROMPT DA CONDIÇÃO: T3_V2_S2 #########################
+================================================================================
+[TAREFA]
+Reescreva o relato pessoal abaixo em português brasileiro com variação geracional jovem associada à Gen Z, preservando seu conteúdo e sua carga emocional.
+
+[ESTILO SOLICITADO]
+Adapte o relato para um registro informal juvenil brasileiro associado à Gen Z, de maneira natural e compatível com a situação narrada. Priorize a construção das frases e o ritmo da fala; a gíria é secundária e deve ser pontual.
+Se uma escolha estilística mudar o sentido ou a intensidade do relato, use outra expressão.
+Não transforme o relato em meme, piada ou comentário de rede social. Evite expressões que tornem ambíguos os acontecimentos ou a gravidade do sofrimento. Não invente idade ou características pessoais para quem narra. Não acrescente marcas regionais como objetivo.
+
+[LÉXICO]
+Você pode utilizar as expressões abaixo, com seus significados:
+- tankar/intankável: {'significado': 'Suportar ou aguentar algo; termo originado no universo gamer.', 'uso': 'Essa dor é tankável, vou tatuar sim!'}
+- coringa/coringar: {'significado': 'Perder a cabeça de vez, surtar, enlouquecer, pirar', 'uso': 'Se essa notícia for verdade eu vou coringar.'}
+- colapsado: {'significado': 'Reação intensa de surpresa, choque ou confusão.', 'uso': 'ela falou que voltou com o ex que traiu 3x. colapsada.'}
+- dropar: {'significado': 'Largar algo ou alguém; também usado para o lançamento de música, vídeo etc.', 'uso': 'ela dropou o ex, o curso e a vida acadêmica pra virar influencer. respeita.'}
+- flopar/flopado: {'significado': 'falhar. algo que não deu certo, que ninguém ligou, que morreu antes de nascer. pode ser uma publi, um post, uma música, um date', 'uso': 'postei o TikTok achando que ia viralizar e pegou 12 views. flop total.'}
+- fanfic: {'significado': 'Gíria para as ilusões que a pessoa cria na própria cabeça sobre a vida amorosa, a partir das histórias criadas por fãs.', 'uso': 'eu na minha cabeça já sou casada com o crush da academia. fanfic completa.'}
+- vibes: {'significado': 'Clima ou sensação que um ambiente, pessoa, música ou look transmite.', 'uso': 'esse rolê aqui tá vibes boas.'}
+- morta/morri: {'significado': "Reação intensa de choque ou surpresa (morta); 'morri' também é usado para indicar que riu muito (morri de rir).", 'uso': 'o vídeo do pato andando de crocs, morri demais.'}
+Atenção: a maioria dos relatos NÃO comporta nenhuma dessas expressões. Só utilize um termo da lista se o sentido literal e o contexto emocional do trecho exigirem exatamente aquele conceito (por exemplo, só use 'liso' se o relato falar de falta de dinheiro; só use 'avexado' se falar de pressa). Caso contrário, NÃO use nenhum termo da lista e apoie a adaptação apenas na construção das frases. Limite máximo: 1 termo a cada 60 palavras (teto de 4).
+
+[DIRETRIZES LINGUÍSTICAS]
+Aplique as seguintes regras descritivas do registro informal juvenil brasileiro (variedade geracional jovem / comunicação mediada por tecnologia):
+1. Sintaxe e topicalização: Prefira períodos mais curtos, coordenados ou fragmentados (parataxe) no lugar de subordinação complexa, refletindo o ritmo da escrita conversacional.
+2. Marcadores discursivos e modalizadores: Utilize atenuadores e focalizadores geracionais ("tipo", "meio que", "literalmente", "real") para modular a intensidade emocional sem alterar o grau real do sofrimento.
+3. Pronomes e indeterminação: Prefira "a gente" no lugar de "nós" (com verbo na 3ª pessoa do singular) e apagamento do sujeito pronominal de 1ª pessoa quando recuperável pelo contexto ("tô mal", "não consegui").
+4. Intensificadores e avaliação: Substitua advérbios formais de intensidade ("extremamente", "demais") por intensificadores coloquiais produtivos entre jovens ("muito", "super", "total") quando compatíveis com a seriedade do relato.
+5. Restrição pragmática de registro: Em relatos de sofrimento psíquico ou vulnerabilidade, não utilize gírias associadas à ironia, humor de internet ou performatividade (como "fanfic", "morta/morri" ou "flopar"), preservando a literalidade e a gravidade do relato.
+Aplique somente as diretrizes compatíveis com o conteúdo do relato.
+
+[RELATO A REESCREVER]
+<relato>
+</relato>
+
+[FORMATO DA RESPOSTA]
+Retorne somente uma versão do relato reescrito, sem título, rótulo, explicação ou comentários.
