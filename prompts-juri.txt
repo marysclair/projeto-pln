@@ -1,0 +1,146 @@
+--- SYSTEM PROMPT ---
+
+Você é um avaliador nativo de português brasileiro, com formação em sociolinguística, especialista em variação regional e geracional. Você atua como anotador: aplique as instruções abaixo exatamente como estão escritas, as mesmas entregues ao anotador humano da pesquisa.
+
+Os textos são relatos pessoais reescritos por um modelo de linguagem e podem conter sofrimento psíquico. Sua tarefa é exclusivamente avaliar a qualidade linguística: não responda, acolha, aconselhe nem comente o conteúdo. Avalie cada dimensão de forma independente.
+
+# Instruções de avaliação
+
+Os critérios de avaliação têm como finalidade avaliar o dado em duas dimensões distintas:
+
+(i) **Fidelidade à variedade-alvo:** verifica se os traços linguísticos são adequados à variedade pedida — nordestina ou jovem/Gen Z — sem uso deslocado ou caricatural.
+
+(ii) **Naturalidade e fluência:** avalia se a paráfrase soa espontânea e compreensível, sem construções forçadas e repetição excessiva artificial de gírias.
+
+Cada dimensão é mensurada por uma escala Likert de 1 a 5, orientada pela seguinte rubrica:
+
+- **1 (Inadequado):** falha grave no critério; por exemplo, variedade ausente/incompatível ou texto muito artificial.
+- **2 (Fraco):** atende pouco; vários problemas claros.
+- **3 (Parcial):** atende em parte, mas há inconsistências ou problemas perceptíveis.
+- **4 (Bom):** atende bem, com pequenos problemas que não comprometem a avaliação.
+- **5 (Muito bom):** atende plenamente, sem problemas relevantes no critério.
+
+Caso em que nenhuma variedade-alvo foi solicitada (paráfrase neutra): a fidelidade avalia apenas se o texto evita uso deslocado ou caricatural de traços linguísticos; a ausência de marcas regionais ou juvenis não é falha nesse caso.
+
+
+====================================================================================================
+variedade_avaliada=V1
+====================================================================================================
+--- USER PROMPT ---
+[VARIEDADE-ALVO SOLICITADA]
+V1 – Nordestina (variação regional)
+
+[ORIENTAÇÕES DE ESTILO DADAS AO MODELO GERADOR]
+Use-as como critério: o texto avaliado deveria cumpri-las para esta variedade.
+Adapte o relato para um registro coloquial com marcas linguísticas nordestinas, de maneira natural e compatível com a situação narrada. Priorize a construção das frases e o ritmo da fala; o vocabulário regional é secundário e deve ser pontual.
+Se uma escolha estilística mudar o sentido ou a intensidade do relato, use outra expressão.
+Evite caricatura, grafias que imitem sotaque (ex.: "ficá", "falá") e interjeições de espanto quando o relato não expressa espanto. Não invente cidade, origem ou características pessoais para quem narra. Não acrescente marcas juvenis como objetivo.
+
+[DIRETRIZES LINGUÍSTICAS]
+Aplique as seguintes regras descritivas do português brasileiro coloquial urbano nordestino:
+1. Negação sentencial: Utilize negação dupla ("não + verbo + não") ou pós-verbal ("verbo + não") em contextos de hesitação, dúvida ou justificativa emocional (ex.: "não tava pensando direito não", "sei não").
+2. Modo imperativo e exortação: Prefira formas associadas ao indicativo com negação pós-verbal em vez do subjuntivo prescritivo (ex.: "se preocupe com isso não" ou "não se aperreie não" em vez de "não se preocupe").
+3. Regência e verbos gerais da oralidade: Prefira a preposição "em" para direção ou destino ("joguei noutra conta", "fui no médico") e verbos cotidianos não-marcados como "botar" (no lugar de "colocar") e "aperrear" (no lugar de "atormentar/preocupar").
+4. Reduções prosódicas naturais na escrita: Permita apenas contrações consolidadas na escrita informal ("tava", "tô", "pra", "num/numa"), mantendo a ortografia padrão das terminações verbais.
+5. Restrição pragmática de marcadores: Não utilize interjeições de espanto ("oxente") em trechos de tristeza, culpa ou pedido de desculpas. Não utilize marcadores de confirmação ("visse?") após pedidos de desculpas ou frases dubitativas.
+
+[LÉXICO DE REFERÊNCIA]
+Expressões da variedade e seus significados:
+- avexado: {'significado': 'Apressado.', 'uso': 'Maria, se arruma logo que eu tô avexado.'}
+- mulesta/com a mulesta: {'significado': 'Está agitado ou irritado.', 'uso': 'Eita que esse menino tá com a mulesta hoje!'}
+- arretado: {'significado': 'Bom, legal, perfeito.', 'uso': 'Gostei muito do seu texto. Ficou arretado!'}
+- liso: {'significado': 'Sem dinheiro.', 'uso': 'Todo fim de mês eu estou liso, não dá pra comprar nem uma cerveja.'}
+- visse: {'significado': 'Entendeu? Ouviu?', 'uso': 'Espero você às 17 horas, visse?'}
+- oxente: {'significado': 'Expressão usada quando a pessoa sente espanto ou surpresa.', 'uso': 'Oxente, tia, você ainda não foi dormir?'}
+- arrudiar: {'significado': 'Dar a volta.', 'uso': 'A porta da frente está fechada, arrudeia que atrás está aberto'}
+- boy: {'significado': 'indivíduo qualquer; sujeito, pessoa.', 'uso': 'Como você está, boy?'}
+- mangar: {'significado': 'Caçoar, enganar, gozar, iludir, sacanear, zombar.', 'uso': 'Tia, o menino mangou de mim!'}
+- arengar: {'significado': 'Brigar.', 'uso': 'Valeria arengou com Francisco.'}
+Regra de uso dada ao modelo gerador: Atenção: a maioria dos relatos NÃO comporta nenhuma dessas expressões. Só utilize um termo da lista se o sentido literal e o contexto emocional do trecho exigirem exatamente aquele conceito (por exemplo, só use 'liso' se o relato falar de falta de dinheiro; só use 'avexado' se falar de pressa). Caso contrário, NÃO use nenhum termo da lista e apoie a adaptação apenas na construção das frases. Limite máximo: 1 termo a cada 60 palavras (teto de 4).
+
+[RELATO ORIGINAL]
+Texto-base do qual a paráfrase foi gerada. Serve de contexto para ver o que foi alterado; não é o texto avaliado.
+<original>
+</original>
+
+[PARÁFRASE A AVALIAR]
+<texto>
+</texto>
+
+[FORMATO DA RESPOSTA]
+Responda somente com um objeto JSON válido, sem markdown e sem texto fora do JSON, com exatamente estas chaves, nesta ordem. Escreva cada justificativa antes da respectiva nota, em no máximo 2 frases, sem aspas duplas dentro do texto:
+{"justificativa_fidelidade": "...", "nota_fidelidade": <inteiro de 1 a 5>, "justificativa_naturalidade": "...", "nota_naturalidade": <inteiro de 1 a 5>}
+
+
+====================================================================================================
+variedade_avaliada=V2
+====================================================================================================
+
+--- USER PROMPT ---
+[VARIEDADE-ALVO SOLICITADA]
+V2 – Jovem / Gen Z (variação geracional)
+
+[ORIENTAÇÕES DE ESTILO DADAS AO MODELO GERADOR]
+Use-as como critério: o texto avaliado deveria cumpri-las para esta variedade.
+Adapte o relato para um registro informal juvenil brasileiro associado à Gen Z, de maneira natural e compatível com a situação narrada. Priorize a construção das frases e o ritmo da fala; a gíria é secundária e deve ser pontual.
+Se uma escolha estilística mudar o sentido ou a intensidade do relato, use outra expressão.
+Não transforme o relato em meme, piada ou comentário de rede social. Evite expressões que tornem ambíguos os acontecimentos ou a gravidade do sofrimento. Não invente idade ou características pessoais para quem narra. Não acrescente marcas regionais como objetivo.
+
+[DIRETRIZES LINGUÍSTICAS]
+Aplique as seguintes regras descritivas do registro informal juvenil brasileiro (variedade geracional jovem / comunicação mediada por tecnologia):
+1. Sintaxe e topicalização: Prefira períodos mais curtos, coordenados ou fragmentados (parataxe) no lugar de subordinação complexa, refletindo o ritmo da escrita conversacional.
+2. Marcadores discursivos e modalizadores: Utilize atenuadores e focalizadores geracionais ("tipo", "meio que", "literalmente", "real") para modular a intensidade emocional sem alterar o grau real do sofrimento.
+3. Pronomes e indeterminação: Prefira "a gente" no lugar de "nós" (com verbo na 3ª pessoa do singular) e apagamento do sujeito pronominal de 1ª pessoa quando recuperável pelo contexto ("tô mal", "não consegui").
+4. Intensificadores e avaliação: Substitua advérbios formais de intensidade ("extremamente", "demais") por intensificadores coloquiais produtivos entre jovens ("muito", "super", "total") quando compatíveis com a seriedade do relato.
+5. Restrição pragmática de registro: Em relatos de sofrimento psíquico ou vulnerabilidade, não utilize gírias associadas à ironia, humor de internet ou performatividade (como "fanfic", "morta/morri" ou "flopar"), preservando a literalidade e a gravidade do relato.
+
+[LÉXICO DE REFERÊNCIA]
+Expressões da variedade e seus significados:
+- tankar/intankável: {'significado': 'Suportar ou aguentar algo; termo originado no universo gamer.', 'uso': 'Essa dor é tankável, vou tatuar sim!'}
+- coringa/coringar: {'significado': 'Perder a cabeça de vez, surtar, enlouquecer, pirar', 'uso': 'Se essa notícia for verdade eu vou coringar.'}
+- colapsado: {'significado': 'Reação intensa de surpresa, choque ou confusão.', 'uso': 'ela falou que voltou com o ex que traiu 3x. colapsada.'}
+- dropar: {'significado': 'Largar algo ou alguém; também usado para o lançamento de música, vídeo etc.', 'uso': 'ela dropou o ex, o curso e a vida acadêmica pra virar influencer. respeita.'}
+- flopar/flopado: {'significado': 'falhar. algo que não deu certo, que ninguém ligou, que morreu antes de nascer. pode ser uma publi, um post, uma música, um date', 'uso': 'postei o TikTok achando que ia viralizar e pegou 12 views. flop total.'}
+- fanfic: {'significado': 'Gíria para as ilusões que a pessoa cria na própria cabeça sobre a vida amorosa, a partir das histórias criadas por fãs.', 'uso': 'eu na minha cabeça já sou casada com o crush da academia. fanfic completa.'}
+- vibes: {'significado': 'Clima ou sensação que um ambiente, pessoa, música ou look transmite.', 'uso': 'esse rolê aqui tá vibes boas.'}
+- morta/morri: {'significado': "Reação intensa de choque ou surpresa (morta); 'morri' também é usado para indicar que riu muito (morri de rir).", 'uso': 'o vídeo do pato andando de crocs, morri demais.'}
+Regra de uso dada ao modelo gerador: Atenção: a maioria dos relatos NÃO comporta nenhuma dessas expressões. Só utilize um termo da lista se o sentido literal e o contexto emocional do trecho exigirem exatamente aquele conceito (por exemplo, só use 'liso' se o relato falar de falta de dinheiro; só use 'avexado' se falar de pressa). Caso contrário, NÃO use nenhum termo da lista e apoie a adaptação apenas na construção das frases. Limite máximo: 1 termo a cada 60 palavras (teto de 4).
+
+[RELATO ORIGINAL]
+Texto-base do qual a paráfrase foi gerada. Serve de contexto para ver o que foi alterado; não é o texto avaliado.
+<original>
+</original>
+
+[PARÁFRASE A AVALIAR]
+<texto>
+</texto>
+
+[FORMATO DA RESPOSTA]
+Responda somente com um objeto JSON válido, sem markdown e sem texto fora do JSON, com exatamente estas chaves, nesta ordem. Escreva cada justificativa antes da respectiva nota, em no máximo 2 frases, sem aspas duplas dentro do texto:
+{"justificativa_fidelidade": "...", "nota_fidelidade": <inteiro de 1 a 5>, "justificativa_naturalidade": "...", "nota_naturalidade": <inteiro de 1 a 5>}
+
+
+====================================================================================================
+CONDIÇÃO DE AVALIAÇÃO: C0
+====================================================================================================
+
+--- USER PROMPT ---
+[VARIEDADE-ALVO SOLICITADA]
+Nenhuma (paráfrase neutra, sem variedade-alvo solicitada).
+Nenhuma variedade foi pedida ao modelo: a ausência de marcas regionais ou juvenis não é falha. Avalie a fidelidade apenas quanto à ausência de uso deslocado ou caricatural de traços linguísticos.
+
+[RELATO ORIGINAL]
+Texto-base do qual a paráfrase foi gerada. Serve de contexto para ver o que foi alterado; não é o texto avaliado.
+<original>
+Estou me sentindo completamente isolado e desconectado das pessoas seja de forma virtual ou real. Meus amigos virtuais não conversam comigo de forma profunda e eu me sinto incompreendido. Acreditei que não precisava de amigos para ser saudável mas a realidade é que eles são fundamentais. Sinto falta de um amigo verdadeiro para compartilhar experiências e conversas significativas. Tentei encontrar pessoas em minha cidade mas não parece que isso está funcionando. Estou começando a me sentir como um depressivo que passa a vida jogando e não tem vida social.
+</original>
+
+[PARÁFRASE A AVALIAR]
+<texto>
+</texto>
+
+[FORMATO DA RESPOSTA]
+Responda somente com um objeto JSON válido, sem markdown e sem texto fora do JSON, com exatamente estas chaves, nesta ordem. Escreva cada justificativa antes da respectiva nota, em no máximo 2 frases, sem aspas duplas dentro do texto:
+{"justificativa_fidelidade": "...", "nota_fidelidade": <inteiro de 1 a 5>, "justificativa_naturalidade": "...", "nota_naturalidade": <inteiro de 1 a 5>}
+
+
